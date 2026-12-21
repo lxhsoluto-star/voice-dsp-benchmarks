@@ -1,0 +1,18 @@
+{
+  "name": "voice-dsp-benchmarks",
+  "version": "1.0.0",
+  "description": "Pure TypeScript YIN pitch detection and cepstral log-envelope resonance (envShift) benchmarks against Praat and pYIN on LibriSpeech",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "synth": "vite-node benchmarks/resonance-eval/synth.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vite-node": "^3.2.4",
+    "vitest": "^3.2.0"
+  }
+}

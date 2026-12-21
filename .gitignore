@@ -1,0 +1,5 @@
+node_modules/
+work/
+corpus/
+.venv/
+.DS_Store
