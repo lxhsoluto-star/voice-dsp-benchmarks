@@ -70,8 +70,10 @@ sh benchmarks/resonance-eval/run-all.sh work 5500
 All tools run locally in the browser as static assets with zero audio uploaded:
 
 - [Online Voice Pitch Analyzer](https://vocalanalyzer.org/) — speaking median F0, 10th–90th percentile range, pitch movement, and band shares
+- [Online Pitch Detector](https://vocalanalyzer.org/pitch-detector) — real-time note, Hz, and cent offset finder for voice and instruments (live mic or audio file)
 - [Voice Hz Test](https://vocalanalyzer.org/voice-hz-test) — live frequency readout in hertz and nearest musical note
-- [Vocal Range Test](https://vocalanalyzer.org/vocal-range-test) & [Voice Type Test](https://vocalanalyzer.org/voice-type-test) — 0.3 s ±60-cent hold gate and six-category classical overlap ranking
+- [Vocal Range Test](https://vocalanalyzer.org/vocal-range-test) & [Voice Type Test](https://vocalanalyzer.org/voice-type-test) — 0.3 s ±60-cent hold gate, audible range playback, and six-category classical overlap ranking
+- [Tone Deaf Test](https://vocalanalyzer.org/tone-deaf-test) — two-minute pitch discrimination and sing-back matching check
 - [Voice Gender Test](https://vocalanalyzer.org/voice-gender-test) — non-verdict pitch distribution across typical adult ranges
 - [Voice Feminization Pitch Tracker](https://vocalanalyzer.org/voice-feminization-test) & [FTM Voice Training Log](https://vocalanalyzer.org/ftm-voice-training) — target tracking, local history, neutral-band display, and `#setup=` fragment presets
 - [Experimental Voice Resonance Test](https://vocalanalyzer.org/voice-resonance-test) — self-compared `envShift` against your own local baseline
